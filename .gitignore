@@ -2,3 +2,5 @@
 dist/mockups/j-fletcher-art-02-dark-gallery.png
 /dist/mockups
 *.zip
+config.bat
+node_modules
